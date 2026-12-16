@@ -22,6 +22,7 @@
 - 首次启用 `system` 作用域后，以及更新 module 的 system_server 侧逻辑后，请执行一次软重启或重启设备；
 - 应用内「一键重启作用域」只重启 SystemUI 与 smartmultiwindow，不会重启 system_server；
 - 软重启前，之前已加载的 system_server Hook 仍可继续工作。
+- 公开版使用独立发布密钥签名；若设备上装过旧本地调试密钥签名的预发布版（同为 v1.0.0/versionCode 16），需先卸载旧版再安装本公开版。
 
 ## 已知限制
 
