@@ -1,4 +1,4 @@
-# Beter Fold
+# Better Fold
 
 优化折叠屏使用，目前适配：**xfold3、xfold5** 的 LSPosed 多窗口与系统增强模块。
 
@@ -6,7 +6,6 @@
 - 包名：`io.github.xlaxy.vivomwprobe`
 - 版本：`1.5.9-beta` / versionCode `78`（测试版）
 - LSPosed API：modern libxposed **API 102**
-- 图标：蓝色圆角终端脸（`>_` + `#` 双眼 + 底部三键）
 
 ## 当前实现
 
@@ -15,8 +14,7 @@
 - **多小窗**：内屏可见小窗上限 2→4（count-only）；外屏保持原厂 1；折叠保持原厂收起全部。
 - **系统应用 Hook（默认关闭、版本白名单）**：
   - 应用商店 9 项净化；安装器广告/守护引导净化；主题商店 VIP/去广告；更新暂停子开关；安装检测直接放行。
-- **UI**：按 App 小卡入口 + 子页；Hero 三态（绿/黄/红）；真实 backdrop blur 液态玻璃底栏。
-- 双设备：XFold5 (PD2436) / XFold3 (PD2303)；排除 Fold3 Pro；XFold3 为代码级适配与能力探测。
+- 双设备：XFold5 (PD2436) / XFold3 (PD2303); XFold3 仅为代码级适配与能力探测。
 
 ## 已知 bug（重要）
 
