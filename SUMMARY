@@ -1,1 +1,1 @@
-Beter Fold — 优化折叠屏使用，目前适配：xfold3、xfold5（LSPosed API 102，1.6.1 正式版）
+Better Fold — 优化折叠屏使用，目前适配：xfold3、xfold3 pro、xfold5（LSPosed API 102，1.8.0 正式版）。整合 COTA / GameWatch / DeviceReg 拦截开关、统一日志窗口与私有缓存、外屏自动旋转修复。
